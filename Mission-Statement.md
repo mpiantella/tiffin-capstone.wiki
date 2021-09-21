@@ -1,0 +1,1 @@
+The main goal of this tool is to help women help themselves find a better quality of life by finding online jobs, and if they need, free online resources that could help them qualify for those jobs.
