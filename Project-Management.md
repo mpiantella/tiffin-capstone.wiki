@@ -26,3 +26,9 @@ Cost, scope, and time. **
 
  
 # Analysis
+
+# Design
+
+# Implementation
+
+# Controls and Maintenance
