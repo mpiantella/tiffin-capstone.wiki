@@ -7,11 +7,11 @@ Cost, scope, and time. **
 
 ## SWOT
 
-|template type|SWOT Analysis Template|FIELD3                                                            |FIELD4|FIELD5|FIELD6|FIELD7      |
+|template type|SWOT Analysis Template|FIELD3                                                            |note  |votes |score | owner      |
 |-------------|----------------------|------------------------------------------------------------------|------|------|------|------------|
 |name         |Remote Brilliance     |                                                                  |      |      |      |            |
 |objective    |                      |                                                                  |      |      |      |            |
-|list         |list_description      |item                                                              |note  |votes |score |owner       |
+|list         |list_description      |item                                                              |      |      |      |            |
 |Strengths    |                      |Uniquely serves a market                                          |      |1     |0     |maria lucena|
 |Strengths    |                      |There is demand for remote jobs                                   |      |1     |0     |maria lucena|
 |Strengths    |                      |Noble goal                                                        |      |1     |0     |maria lucena|
