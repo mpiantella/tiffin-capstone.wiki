@@ -7,7 +7,7 @@ Cost, scope, and time. **
 
 ## SWOT
 
-|template type|SWOT Analysis Template|FIELD3                                                            |note  |votes |score | owner      |
+|template type|SWOT Analysis Template|Item                                                              |note  |votes |score | owner      |
 |-------------|----------------------|------------------------------------------------------------------|------|------|------|------------|
 |name         |Remote Brilliance     |                                                                  |      |      |      |            |
 |objective    |                      |                                                                  |      |      |      |            |
