@@ -11,12 +11,11 @@ Cost, scope, and time. **
 |-------------|----------------------|------------------------------------------------------------------|------|------|------|------------|
 |name         |Remote Brilliance     |                                                                  |      |      |      |            |
 |objective    |                      |                                                                  |      |      |      |            |
-|list         |list_description      |item                                                              |      |      |      |            |
 |Strengths    |                      |Uniquely serves a market                                          |      |1     |0     |maria lucena|
 |Strengths    |                      |There is demand for remote jobs                                   |      |1     |0     |maria lucena|
 |Strengths    |                      |Noble goal                                                        |      |1     |0     |maria lucena|
 |Weaknesses   |                      |There are many online tools that serve a similar purpose          |      |1     |0     |maria lucena|
-|Weaknesses   |                      |The goal with be broad                                            |      |1     |0     |maria lucena|
+|Weaknesses   |                      |The goal could be too broad                                       |      |1     |0     |maria lucena|
 |Weaknesses   |                      |Users can learn the purpose and apply to other tools              |      |1     |0     |maria lucena|
 |Opportunities|                      |Leave the goals portion out if the scope becomes too guide        |      |1     |0     |maria lucena|
 |Opportunities|                      |Limited resources for conducting in-depth studies                 |      |1     |0     |maria lucena|
