@@ -1,8 +1,27 @@
-## Planning
+# Planning
 
 Github offers a feature to manage projects from the repositories. By using this tool I can centralize the management of the project, document the process, staying close to the code. This is a free tool, with a simple user interface, well documented and functional. The user experience is well thought out and the chosen, Kanban template is ideal for a solo project. The chosen project 
 
 Cost, scope, and time. **  
+
+
+## SWOT
+
+|template type|SWOT Analysis Template|FIELD3                                                            |FIELD4|FIELD5|FIELD6|FIELD7      |
+|-------------|----------------------|------------------------------------------------------------------|------|------|------|------------|
+|name         |Remote Brilliance     |                                                                  |      |      |      |            |
+|objective    |                      |                                                                  |      |      |      |            |
+|list         |list_description      |item                                                              |note  |votes |score |owner       |
+|Strengths    |                      |Uniquely serves a market                                          |      |1     |0     |maria lucena|
+|Strengths    |                      |There is demand for remote jobs                                   |      |1     |0     |maria lucena|
+|Strengths    |                      |Noble goal                                                        |      |1     |0     |maria lucena|
+|Weaknesses   |                      |There are many online tools that serve a similar purpose          |      |1     |0     |maria lucena|
+|Weaknesses   |                      |The goal with be broad                                            |      |1     |0     |maria lucena|
+|Weaknesses   |                      |Users can learn the purpose and apply to other tools              |      |1     |0     |maria lucena|
+|Opportunities|                      |Leave the goals portion out if the scope becomes too guide        |      |1     |0     |maria lucena|
+|Opportunities|                      |Limited resources for conducting in-depth studies                 |      |1     |0     |maria lucena|
+|Threats      |                      |The idea could be quickly mimicked by larger professional networks|      |1     |0     |maria lucena|
+|Threats      |                      |The UI will be basic                                              |      |1     |0     |maria lucena|
 
 
 
