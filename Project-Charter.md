@@ -5,7 +5,7 @@
 
 |Course Title | CST460_151 Research in Computer Science |
 | ------------- | ----------- |
-|Course /Term** |Fall 2021|
+|Course /Term |Fall 2021|
 |Professor’s Name |Owen Fritz|
 
 ### Purpose of Group (Project):
