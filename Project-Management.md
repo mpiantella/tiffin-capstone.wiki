@@ -50,6 +50,9 @@ I will be the only developer working on this project. After conducting some anal
 
 The project features will need to be limited. The UI should be aesthetically pleasing, but the minimalist approach will be taken. Implementation should be limited to 6 weeks. Design should be completed within a week. 
 
+## Risks
+
+Time is a significant constraint for this project. With only one developer on board, I would need to manage my tasks very carefully and not overexert any duties. There is a lot to build, and the best way to manage the risks is by instead of building functionality that does not add significant value. AWS can become costly if the services being used are not configured correctly. Use billing alerts to know when the testing is close to hitting the free tier accommodations and try to halt actions that incur extra expenses. UI will need to remain simple to avoid scope creep with design implementation. Security needs to be evaluated with Cognito or AppSync.
 
 ***
 
@@ -68,6 +71,7 @@ The project features will need to be limited. The UI should be aesthetically ple
 # Controls and Maintenance
 
 **Expectations**:  Security will be built into the App. If she will have users logging in, how many attempts before they are locked out, encryption, etc. She may need to outline this in a report too. Maintenance is more post-implementation and she may not be able to do this section. There are 5 types of maintenance: perfective, corrective, adaptive, and preventive
+
 
 
 [References](https://github.com/mpiantella/tiffin-capstone/wiki/References).
