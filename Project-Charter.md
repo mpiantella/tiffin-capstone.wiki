@@ -3,9 +3,10 @@
 
 **Purpose**: to explicitly state the purpose of the team, how the team will accomplish the assignment, and establish ground rules of professionalism to achieve results.  
 
-**Course Title**:	CST460_151 Research in Computer Science
-**Course /Term**: Fall 2021
-**Professor’s Name**: Owen Fritz
+|Course Title | CST460_151 Research in Computer Science |
+| ------------- | ----------- |
+|Course /Term** |Fall 2021|
+|Professor’s Name |Owen Fritz|
 
 ### Purpose of Group (Project):
 
