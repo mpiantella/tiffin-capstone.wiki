@@ -7,7 +7,7 @@ Github offers a feature to manage projects from the repositories. By using this 
 
 ## SWOT
 
-|Objectuive   |Item                                                              |note  |votes |score | owner      |
+|Objective   |Item                                                              |note  |votes |score | owner      |
 |-------------|------------------------------------------------------------------|------|------|------|------------|
 |Strengths    |Uniquely serves a market                                          |      |1     |0     |Maria Lucena|
 |Strengths    |There is demand for remote jobs                                   |      |1     |0     |Maria Lucena|
