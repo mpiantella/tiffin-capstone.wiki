@@ -2,4 +2,4 @@ There are many business and online employment services with a plethora of inform
 
 The fact that women are underpaid, and many have had to leave the workforce because of the constraints imposed on them due to the pandemic, makes this effort relevant. “Women earn 82 cents for every dollar a man earns” (5 facts about the state of the gender pay gap), which is why the targeted audience is women. Women shouldn't have to choose between having a career and helping their families. Working or studying from home offers a great deal of flexibility and is cost-effective. It also empowers women who have to be home to take care of children or other love ones, to manage their family duties while removing commute time and having a flexible schedule. There are also many online resources that they can use to slowly train for better jobs and overall improve their quality of life.
 
-See [references](https://refernes).
+[References](https://github.com/mpiantella/tiffin-capstone/wiki/References).
