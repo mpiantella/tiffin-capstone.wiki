@@ -55,20 +55,11 @@ Are there any other software applications that currently exist like this? If yes
 
 One could argue that LinkedIn is already doing this. There are indeed many networking platforms that focus on helping women become more educated about their opportunities and helping them break the glass ceiling. This wants to connect them to remote jobs and low cost to free training. Ideally, this will connect women to organizations with the funds to help them train and organizations that they can qualify for.
 
-
-
 Team Information
 Team Name: Pretty Tough
 
-
 Team Logo:
-
- 
-
+![Pretty Tough Logo](https://github.com/mpiantella/tiffin-capstone/blob/main/docs/logo.png)
 
 Team Motto:
 Connect women and improve their lives.
-
-
-
-
