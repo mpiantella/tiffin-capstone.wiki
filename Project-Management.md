@@ -7,28 +7,23 @@ Github offers a feature to manage projects from the repositories. By using this 
 
 ## SWOT
 
-|template type|SWOT Analysis Template|Item                                                              |note  |votes |score | owner      |
-|-------------|----------------------|------------------------------------------------------------------|------|------|------|------------|
-|name         |Remote Brilliance     |                                                                  |      |      |      |            |
-|objective    |                      |                                                                  |      |      |      |            |
-|Strengths    |                      |Uniquely serves a market                                          |      |1     |0     |maria lucena|
-|Strengths    |                      |There is demand for remote jobs                                   |      |1     |0     |maria lucena|
-|Strengths    |                      |Noble goal                                                        |      |1     |0     |maria lucena|
-|Weaknesses   |                      |There are many online tools that serve a similar purpose          |      |1     |0     |maria lucena|
-|Weaknesses   |                      |The goal could be too broad                                       |      |1     |0     |maria lucena|
-|Weaknesses   |                      |Lack of intellectual property                                     |      |1     |0     |maria lucena|
-|Weaknesses   |                      |Users can learn the purpose and apply to other tools              |      |1     |0     |maria lucena|
-|Opportunities|                      |Leave the goals portion out if the scope becomes too guide        |      |1     |0     |maria lucena|
-|Opportunities|                      |Limited resources for conducting in-depth studies                 |      |1     |0     |maria lucena|
-|Threats      |                      |The idea could be quickly mimicked by larger professional networks|      |1     |0     |maria lucena|
-|Threats      |                      |The UI will be basic                                              |      |1     |0     |maria lucena|
-
+|Objectuive   |Item                                                              |note  |votes |score | owner      |
+|-------------|------------------------------------------------------------------|------|------|------|------------|
+|Strengths    |Uniquely serves a market                                          |      |1     |0     |Maria Lucena|
+|Strengths    |There is demand for remote jobs                                   |      |1     |0     |Maria Lucena|
+|Strengths    |Noble goal                                                        |      |1     |0     |Maria Lucena|
+|Weaknesses   |There are many online tools that serve a similar purpose          |      |1     |0     |Maria Lucena|
+|Weaknesses   |The goal could be too broad                                       |      |1     |0     |Maria Lucena|
+|Weaknesses   |Lack of intellectual property                                     |      |1     |0     |Maria Lucena|
+|Weaknesses   |Users can learn the purpose and apply to other tools              |      |1     |0     |Maria Lucena|
+|Opportunities|Leave the goals portion out if the scope becomes too guide        |      |1     |0     |Maria Lucena|
+|Opportunities|Limited resources for conducting in-depth studies                 |      |1     |0     |Maria Lucena|
+|Threats      |The idea could be quickly mimicked by larger professional networks|      |1     |0     |Maria Lucena|
+|Threats      |The UI will be basic                                              |      |1     |0     |Maria Lucena|
 
 ***
 
 ## Feasibility
-
-Description of feasibility
 
 ![(A feasibility study examines operational, technical, economic and schedule factors.  Shelley & Rosenblatt, 2016)](https://github.com/mpiantella/tiffin-capstone/blob/main/docs/feasibility.png)
  
