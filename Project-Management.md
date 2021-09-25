@@ -4,7 +4,6 @@
 
 Github offers a feature to manage projects from the repositories. By using this tool I can centralize the management of the project, document the process, staying close to the code. This is a free tool, with a simple user interface, well documented and functional. The user experience is well thought out and the chosen, Kanban template is ideal for this solo project. 
 
-For costs related to this project see [AWS-Pricing](https://github.com/mpiantella/tiffin-capstone/wiki/AWS-Pricing)
 
 ## SWOT
 
@@ -51,37 +50,36 @@ I will be the only developer working on this project. After conducting some anal
 
 The project features will need to be limited. The UI should be aesthetically pleasing, but the minimalist approach will be taken. Implementation should be limited to 8 weeks (or 4 Sprints). Design should be completed within a week. 
 
-ROI 
+## ROI 
 
 This project has a single developer to execute all of the phases. Popular job-search sites, like Indeed and LinkedIn, have millions of visitors a month. Indeed.com reports it has 250M unique monthly visitors (About indeed, n.d.). The department of labor reports in 2020, there will be 75,538 women in the working force, which make up 48% of it (Women of Working Age n.d.). Remote Brilliance seeks to serve those part of the workforce and those searching. After scanning the market, the aim is to strive for 10,000 active users in the platform a month. 
 
-Infrastructure Costs
+_Infrastructure Costs_
+This leads to a monthly cost of AWS reaching $240 (See AWS Pricing)[https://github.com/mpiantella/tiffin-capstone/wiki/AWS-Pricing] (S3 $20 + CloudFront $85 + AppSync $75 + Lambda $40 + DynamoDB $20, in a year this would cost at least $2880. The first year is free if the consumption does not exceed the free tier specification. Calculating the expected volume of traffic increases for the first three years, the costs of AWS should be around $6000.
 
-This leads to a monthly cost of AWS reaching $240 (S3 $20 + CloudFront $85 + AppSync $75 + Lambda $40 + DynamoDB $20, in a year this would cost at least $2880. The first year is free if the consumption does not exceed the free tier specification. Calculating the expected volume of traffic increases for the first three years, the costs of AWS should be around $6000.
-
-Staff Cost
+_Staff Cost_
 An engineer working full-time on the project for eight weeks would be $25,600 (40 hours x $40 x 16 weeks). Hiring the engineer full-time by offering a $50,0000 salary for three years will cost $150,000. 
 
-Other costs
+_Other Costs_
 Advertisement and unexpected costs can be budgeted at $5000 per year.
 
-Business Model
+**Business Model**
 
-The application can create revenue in two ways: stay free of charge and offering advertisement with a pay-per-click model. That will allow the application to remain nonprofit, and it will help work towards the UN’s Sustainability Goal #5, Achieve gender equality and empower all women and girls (United Nations, n.d.). Another option is to have a subscriber model that will charge a reasonable monthly fee per job posting. To remain comparable and competitive with similar firms in the market, it could start at $20 for up to 10 posting a month. As the site user base and traffic increase, those prices will need to be reevaluated.
+The application can create revenue in two ways: stay free of charge and offering advertisement with a pay-per-click model. That will allow the application to remain nonprofit, and it will help work towards the UN’s Sustainability Goal #5, Achieve gender equality and empower all women and girls (United Nations, n.d.). Another option is to have a subscriber model that will charge a reasonable monthly fee per job posting. To remain comparable and competitive with similar firms in the market, it could start at $20 for up to 10 postings a month. As the site user base and traffic increase, those prices will need to be reevaluated.
 
-Calculating ROI
+**Calculating ROI**
 
 Costs per year: $2880 (AWS)+ $50,000 (Staff) + $5000 (Other) = $57,880
 Revenue per year: (1000 subscribers X $20 x 12 months) = $240,000
 
-Three Years Investment ROI
+**Three Years Investment ROI**
 
 Amount invested: $173,640
 Amount Returned: $720,000
 
 
 | Investment Gain      | $546,360.00 |
-| ----------- | ----------- |
+|----------- | ----------- |
 | ROI      | 314.65%     |
 | Annualized ROI  | 60.40%       |
 | Investment Length | 3.01 years       |
