@@ -85,6 +85,13 @@ Total charges = Compute charges + Request charges = $18.34 + $0.40 = $18.74 per 
 
 When you select on-demand capacity mode for your DynamoDB table, you pay only for the reads and writes your application performs. You can make API calls as needed without managing throughput capacity on the table. DynamoDB handles the management of hardware resources to accommodate your workload with consistent, low-latency performance. DynamoDB charges one write request unit for each write (up to 1 KB) and two write request units for transactional writes. For reads, DynamoDB charges one read request unit for each strongly consistent read (up to 4 KB), two read request units for each transactional read, and one-half read request unit for each eventually consistent read. See Read Consistency for more details.
 
+| Charge Type	| Price       |
+| ------------- | ----------- |
+| Write request units	| $1.25 per million write request units |
+| Read request units	    | $0.25 per million read request units  |
+
+
+
 # References
 
 AWS AppSync Pricing. Amazon. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/appsync/pricing/. 
