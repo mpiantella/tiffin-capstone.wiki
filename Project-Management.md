@@ -39,15 +39,15 @@ Shelley & Rosenblatt,2016
 
 # Analysis
 
-Expectations: Getting the requirements. 5 Categories: Input, Output, Process, Performance, and Security. These can be obtained in many ways (interviews (especially users), surveys, looking at the old system, looking at paper output documents, looking at input documents, etc.). Once you get the requirements, then you make a logical model of the system. She would want to make a model of each screen of the APP. Many requirements should be noticeable in the model such as inputs, processes, and outputs (security and performance may not be so obvious in the model). You would take other things into consideration such as good interface design practices, If there is a database behind the App, etc.
+**Expectations**: Getting the requirements. 5 Categories: Input, Output, Process, Performance, and Security. These can be obtained in many ways (interviews (especially users), surveys, looking at the old system, looking at paper output documents, looking at input documents, etc.). Once you get the requirements, then you make a logical model of the system. She would want to make a model of each screen of the APP. Many requirements should be noticeable in the model such as inputs, processes, and outputs (security and performance may not be so obvious in the model). You would take other things into consideration such as good interface design practices, If there is a database behind the App, etc.
 
 # Design
-Expectations: Here is where you can build the APP based on the logical model.
+**Expectations**: Here is where you can build the APP based on the logical model.
 
 # Implementation
 
-Expectations: This is testing all aspects of the system and mapping out how this will be implemented. If she is going to list it for sale then or for download, There would be an implementation plan on how this will be done. Training and user manuals (if an App this may be part of the APP). 
+**Expectations**: This is testing all aspects of the system and mapping out how this will be implemented. If she is going to list it for sale then or for download, There would be an implementation plan on how this will be done. Training and user manuals (if an App this may be part of the APP). 
 
 # Controls and Maintenance
 
-Expectations:  Security will be built into the App. If she will have users logging in, how many attempts before they are locked out, encryption, etc. She may need to outline this in a report too. Maintenance is more post-implementation and she may not be able to do this section. There are 5 types of maintenance: perfective, corrective, adaptive, and preventive
+**Expectations**:  Security will be built into the App. If she will have users logging in, how many attempts before they are locked out, encryption, etc. She may need to outline this in a report too. Maintenance is more post-implementation and she may not be able to do this section. There are 5 types of maintenance: perfective, corrective, adaptive, and preventive
