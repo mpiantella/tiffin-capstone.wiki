@@ -12,11 +12,12 @@ As part of the AWS Free Tier, you can get started with Amazon S3 for free. Upon 
 # CloudFront (_AWS CloudFront Pricing_)
 
 ## Free Tier
-50 GB of data transfer out
-12 months free
-2,000,000 HTTP or HTTPS Requests
-2,000,000 CloudFront Function Invocations
-Each month for one year
+
+* 50 GB of data transfer out
+* 12 months free
+* 2,000,000 HTTP or HTTPS Requests
+* 2,000,000 CloudFront Function Invocations
+* Each month for one year
 
 ## On-demand
 
@@ -43,15 +44,15 @@ HTTP/HTTPS Requests
 
 A blog application has 50,000 monthly active users that each perform 100 searches. These searches generate 5,000,000 AppSync query operations per month, with an average response size of 3 kilobytes (KB).
 
-Query operation charges	5 million x $4.00 per million operations= $20.00
-Data transfer charges	3 KB x 5 million = 15 million KB = 14.3 GB * $0.09 = $1.29
-Total AppSync charges	$20.00 + $1.29 = $21.29
+* Query operation charges	5 million x .00 per million operations= 0.00
+* Data transfer charges	3 KB x 5 million = 15 million KB = 14.3 GB * .09 = .29
+* Total AppSync charges	0.00 + .29 = 1.29
 
 The Free Tier offers the following monthly usage levels at no charge for 12 months after you sign up for an AWS account.
 
-250,000 query or data modification operations
-250,000 real-time updates
-600,000 connection-minutes
+* 250,000 query or data modification operations
+* 250,000 real-time updates
+* 600,000 connection-minutes
 
 Use beyond these levels is billed at the published rates. The AWS AppSync Free Tier automatically expires after 12 months.
 
@@ -81,11 +82,6 @@ Total monthly charges
 Total charges = Compute charges + Request charges = $18.34 + $0.40 = $18.74 per month
 
 # DynamoDB (_AWS DynamoDb Pricing for On-Demand Capacity_)
-
-Time required to complete the project
-Cost of implementation – design, 
-Cost of infrastructure
-Maintenance costs
 
 When you select on-demand capacity mode for your DynamoDB table, you pay only for the reads and writes your application performs. You can make API calls as needed without managing throughput capacity on the table. DynamoDB handles the management of hardware resources to accommodate your workload with consistent, low-latency performance. DynamoDB charges one write request unit for each write (up to 1 KB) and two write request units for transactional writes. For reads, DynamoDB charges one read request unit for each strongly consistent read (up to 4 KB), two read request units for each transactional read, and one-half read request unit for each eventually consistent read. See Read Consistency for more details.
 
