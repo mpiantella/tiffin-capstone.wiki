@@ -49,6 +49,8 @@ The project features will need to be limited. The UI should be aesthetically ple
 
 This project has a single developer to execute all of the phases. Popular job-search sites, like Indeed and LinkedIn, have millions of visitors a month. Indeed.com reports it has 250M unique monthly visitors (About indeed, n.d.). The department of labor reports in 2020, there will be 75,538 women in the working force, which make up 48% of it (Women of Working Age n.d.). Remote Brilliance seeks to serve those part of the workforce and those searching. After scanning the market, the aim is to strive for 10,000 active users in the platform a month. 
 
+To motivate subscribers to stay connected, analytical tools could be integrated with the platform after the initial MVPs are delivered. This way they can track the activity and visibility of their job posts. Rules and alerts could be configured with this to give special advertising options for job posts that have not had any clicks. Hosting special virtual events each month virtually, and possibly in-person, should be a cost-effective way to create traffic for the site and reassure users that there are visitors and prospective candidates. 
+
 _Infrastructure Costs_:
 This leads to a monthly cost of AWS reaching $240 (See AWS Pricing)[https://github.com/mpiantella/tiffin-capstone/wiki/AWS-Pricing] (S3 $20 + CloudFront $85 + AppSync $75 + Lambda $40 + DynamoDB $20, in a year this would cost at least $2880. The first year is free if the consumption does not exceed the free tier specification. Calculating the expected volume of traffic increases for the first three years, the costs of AWS should be around $6000.
 
@@ -78,6 +80,7 @@ Amount Returned: $720,000
 | ROI      | 314.65%     |
 | Annualized ROI  | 60.40%       |
 | Investment Length | 3.01 years       |
+
 
 
 ## Risks
