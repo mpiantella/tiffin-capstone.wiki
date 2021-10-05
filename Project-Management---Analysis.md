@@ -18,3 +18,7 @@ Fact-Finding
 References
 
 
+Industry market research, reports, and statistics. IBISWorld. (n.d.). Retrieved October 5, 2021, from https://www.ibisworld.com/industry-statistics/market-size/employment-recruiting-agencies-united-states/. 
+Latest work-at-home/telecommuting/mobile work/remote work statistics. Global Workplace Analytics. (2021, August 20). Retrieved October 5, 2021, from https://globalworkplaceanalytics.com/telecommuting-statistics. 
+Statistics on remote workers that will surprise you (2021). Apollo Technical LLC. (2021, September 1). Retrieved October 5, 2021, from https://www.apollotechnical.com/statistics-on-remote-workers. 
+Women in the workforce: United States. Catalyst. (2021, September 20). Retrieved October 5, 2021, from https://www.catalyst.org/research/women-in-the-workforce-united-states/. 
