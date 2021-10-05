@@ -89,9 +89,6 @@ Time is a significant constraint for this project. With only one developer on bo
 
 ***
 
-# Analysis
-
-**Expectations**: Getting the requirements. 5 Categories: Input, Output, Process, Performance, and Security. These can be obtained in many ways (interviews (especially users), surveys, looking at the old system, looking at paper output documents, looking at input documents, etc.). Once you get the requirements, then you make a logical model of the system. She would want to make a model of each screen of the APP. Many requirements should be noticeable in the model such as inputs, processes, and outputs (security and performance may not be so obvious in the model). You would take other things into consideration such as good interface design practices, If there is a database behind the App, etc.
 
 # Design
 
