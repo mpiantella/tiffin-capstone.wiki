@@ -1,3 +1,4 @@
-# [References](https://github.com/mpiantella/tiffin-capstone/wiki/References).
+## [References](https://github.com/mpiantella/tiffin-capstone/wiki/References)
 ***
-_Remote Brilliance_
+
+### _Remote Brilliance_
