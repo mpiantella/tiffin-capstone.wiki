@@ -1,3 +1,3 @@
-![sequence](https://github.com/mpiantella/tiffin-capstone/blob/b247c11cdccdf4d6b910462b60a2e40544659c65/docs/design/sequence-drawings.heic)
+![sequence](https://github.com/mpiantella/tiffin-capstone/blob/03027d778a9fc46c9924aaba724c552ec4305447/docs/design/use-cases.png)
 
-![wireframes](https://github.com/mpiantella/tiffin-capstone/blob/b247c11cdccdf4d6b910462b60a2e40544659c65/docs/design/wireframes%20remote%20brilliance.pdf)
+![wireframes](https://github.com/mpiantella/tiffin-capstone/blob/03027d778a9fc46c9924aaba724c552ec4305447/docs/design/home-wf.png)
