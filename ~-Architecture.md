@@ -1,1 +1,1 @@
-# TODO
+![E2E - Architecture](https://github.com/mpiantella/tiffin-capstone/blob/f24da5fa5dce5c55ecbe73e4e1f033b2ef164039/docs/design/architecture.png)
