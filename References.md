@@ -10,3 +10,11 @@
 * United Nations. (n.d.). Goal 5 | Department of Economic and Social Affairs. United Nations. Retrieved September 25, 2021, from https://sdgs.un.org/goals/goal5. 
 * Women in the workforce: United States. Catalyst. (2021, September 20). Retrieved October 5, 2021, from https://www.catalyst.org/research/women-in-the-workforce-united-states/. 
 * Women of Working Age. United States Department of Labor. (n.d.). Retrieved September 25, 2021, from https://www.dol.gov/agencies/wb/data/latest-annual-data/working-women. 
+
+## AWS
+
+* AWS AppSync Pricing. Amazon. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/appsync/pricing/. 
+* AWS CloudFront Pricing. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/cloudfront/pricing/. 
+* AWS DynamoDb Pricing for On-Demand Capacity (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/dynamodb/pricing/
+* AWS Lambda Pricing. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/lambda/pricing/
+* AWS S3 Pricing. Amazon. (n.d). Retrieved September 25, 2021, from https://aws.amazon.com/s3/pricing/
