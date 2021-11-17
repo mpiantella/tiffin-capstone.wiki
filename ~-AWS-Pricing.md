@@ -92,12 +92,3 @@ When you select on-demand capacity mode for your DynamoDB table, you pay only fo
 
 
 
-# References
-
-AWS AppSync Pricing. Amazon. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/appsync/pricing/. 
-AWS CloudFront Pricing. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/cloudfront/pricing/. 
-AWS DynamoDb Pricing for On-Demand Capacity (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/dynamodb/pricing/
-AWS Lambda Pricing. (n.d.). Retrieved September 25, 2021, from https://aws.amazon.com/lambda/pricing/
-AWS S3 Pricing. Amazon. (n.d). Retrieved September 25, 2021, from https://aws.amazon.com/s3/pricing/
-
-
